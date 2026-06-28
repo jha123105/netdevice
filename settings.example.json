@@ -1,0 +1,16 @@
+{
+  "save_interval": 30,
+  "ping_timeout": 1.0,
+  "sound_enabled": true,
+  "theme": "dark",
+  "sort_by": "status",
+  "sort_order": "asc",
+  "show_sparklines": true,
+  "notification_thresholds": {
+    "packet_loss_warning": 5.0,
+    "packet_loss_critical": 10.0,
+    "response_warning": 100.0,
+    "response_critical": 200.0,
+    "uptime_warning": 99.0
+  }
+}

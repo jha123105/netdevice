@@ -1,0 +1,31 @@
+{
+  "groups": {
+    "Default": {
+      "description": "Default group for all devices",
+      "color": "white"
+    },
+    "Network": {
+      "description": "Network infrastructure devices",
+      "color": "blue"
+    },
+    "Servers": {
+      "description": "Server machines",
+      "color": "green"
+    }
+  },
+  "devices": {
+    "192.168.1.1": {
+      "name": "Main Router",
+      "group": "Network",
+      "uptime_count": 0,
+      "total_checks": 0,
+      "start_time": "2026-01-01T00:00:00",
+      "avg_response": 0,
+      "max_response": 0,
+      "min_response": 0,
+      "packet_loss": 0,
+      "tags": ["critical", "infrastructure"],
+      "history": []
+    }
+  }
+}

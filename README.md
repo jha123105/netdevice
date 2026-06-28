@@ -1,4 +1,4 @@
-<img width="1442" height="959" alt="image" src="https://github.com/user-attachments/assets/15e725b5-c377-4e8b-a7d1-01bfaca5d0fe" /># Network Uptime Monitor
+
 
 A real-time network device uptime monitoring tool with an interactive terminal dashboard, alerts, and reporting.
 

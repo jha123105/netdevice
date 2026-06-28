@@ -139,7 +139,7 @@ Contributions are welcome! Feel free to submit a Pull Request.
 
 ## Author
 
-Your Name — GitHub
+yushie_alya1
 
 ---
 

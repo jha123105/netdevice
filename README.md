@@ -26,23 +26,8 @@ A real-time network device uptime monitoring tool with an interactive terminal d
 
 ## Screenshots
 
-```text
-NETWORK UPTIME DASHBOARD
-2026-06-28 20:54:13    Devices: 7    Online: 5    Offline: 2    Uptime: 98.5%
+<img width="1280" height="851" alt="image" src="https://github.com/user-attachments/assets/bf4103e0-da2e-46c3-9fd7-1a94bbc741c0" />
 
-DEVICE      IP ADDRESS      STATUS      RESPONSE    UPTIME    AVG      MIN/MAX    LOSS    TREND
-────────────────────────────────────────────────────────────────────────────────────────────────────
-Router      192.168.1.1     ● Online     1.2ms      100.0%    1.5ms    1/3ms      0.0%    ▁▂▁▃▁▂▁▁▂▁
-Server 1    10.0.0.5        ● Online     2.7ms       99.9%   16.6ms    2/192ms    0.1%    ▁▅▂▂▁▁▁▁▁▁
-Printer     192.168.1.50    ○ Offline      --        85.2%   12.3ms    5/45ms    14.8%
-
-────────────────────────────────────────────────────────────────────────────────────────────────────
-● Online    ○ Offline
-Response Time:
-<50ms | 50–100ms | >100ms
-```
-
----
 
 ## Quick Start
 

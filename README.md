@@ -1,4 +1,4 @@
-# Network Uptime Monitor
+<img width="1442" height="959" alt="image" src="https://github.com/user-attachments/assets/15e725b5-c377-4e8b-a7d1-01bfaca5d0fe" /># Network Uptime Monitor
 
 A real-time network device uptime monitoring tool with an interactive terminal dashboard, alerts, and reporting.
 
@@ -55,7 +55,7 @@ Response Time:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/netdevice.git
+git clone https://github.com/jha123105/netdevice.git
 cd netdevice
 
 # Run the installer
